@@ -57,8 +57,6 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
     && rm -rf /var/lib/apt/lists/*
 
 # Install PHP extensions
-COPY --from=ghcr.io/mlocati/php-extension-installer /usr/bin/install-php-extensions /usr/local/bin/
-
 # IPE_SAXON_EDITION=HE: install the free Home Edition (XSLT 3.0 is enough for
 # e-invoice transforms); the installer otherwise defaults to the commercial EE,
 # whose distribution layout breaks the configure step.
